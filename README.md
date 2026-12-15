@@ -3,6 +3,10 @@
 
 ### Data Engineer | Technical Artist | Python Developer
 
+## 📊 My GitHub Activity
+
+<img src="assets/contributions.svg" alt="My GitHub contribution graph" width="100%" />
+
 I'm a Data Engineer with a background in Technical Art, 3D Animation, and Rigging, passionate about building efficient data solutions, automating workflows, and transforming raw data into meaningful insights.
 
 With 4+ years of experience in the VFX and game production industry, I've developed a strong foundation in Python scripting, pipeline development, technical problem-solving, and workflow automation. My experience as a Technical Artist has shaped the way I approach engineering: combining creativity with logical thinking to build scalable, efficient, and reliable solutions.
