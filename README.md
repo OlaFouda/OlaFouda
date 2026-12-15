@@ -36,3 +36,6 @@ My experience includes:
 - Developing solutions that bridge the gap between artistic requirements and technical implementation.
 
 This background continues to influence how I approach engineering: with an emphasis on automation, optimization, scalability, and problem-solving.
+
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
