@@ -5,7 +5,7 @@
 
 ## 📊 My GitHub Activity
 
-<img src="assets/contributions.svg" alt="My GitHub contribution graph" width="100%" />
+<img src="activity-graph-mobile.svg" alt="My GitHub contribution graph" width="100%" />
 
 I'm a Data Engineer with a background in Technical Art, 3D Animation, and Rigging, passionate about building efficient data solutions, automating workflows, and transforming raw data into meaningful insights.
 
