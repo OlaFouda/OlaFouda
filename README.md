@@ -36,11 +36,3 @@ My experience includes:
 - Developing solutions that bridge the gap between artistic requirements and technical implementation.
 
 This background continues to influence how I approach engineering: with an emphasis on automation, optimization, scalability, and problem-solving.
-
-### 🎯 Currently Exploring
-
-- Building cloud-native data engineering solutions.
-- Designing scalable ETL/ELT pipelines.
-- Working with distributed data processing using PySpark and Delta Lake.
-- Developing modern data warehouse architectures.
-- Exploring cloud technologies and data platform optimization.
